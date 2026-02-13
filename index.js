@@ -38,3 +38,4 @@ async function getWeather(cityName) {
 }
 
 getWeather(city);
+// CLI Weather App using OpenWeather API
